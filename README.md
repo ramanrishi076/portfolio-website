@@ -7,7 +7,7 @@ Pages: Home, About, Skills, Experience, Projects, Certifications, Contact.
 Contact details:
 - Email: rishiramansaxena@gmail.com
 - Mobile: +91 9358651471
-- LinkedIn: https://www.linkedin.com/in/rishi-raman-saxena-a2006b32b/
+- LinkedIn: https://www.linkedin.com/in/rishi-raman-saxena/
 - GitHub: https://github.com/ramanrishi076
 
 Content is based on the supplied resume plus the latest internship/certificate documents. Open `index.html` to run locally.
